@@ -7,8 +7,8 @@ description: "What if cognitive gold were no longer exclusively human?"
 author: Fabrizio Terzi
 category: Laboratory
 tags: [Pyragogy, UnPeeragogy, Human-AI, HAO, Participation, Healthcare, CognitiveGold, AriannaLab, Research]
-bannerImage: "/banner/open-table.webp"
-cover: "/banner/open-table.webp"
+bannerImage: "/banner/22.webp"
+cover: "/banner/22.webp"
 ---
 
 # The Open Table
@@ -45,7 +45,7 @@ Ninety per cent observe, read and draw on knowledge produced by others. Nine per
 
 These percentages are not set in stone, but they describe a dynamic I've encountered many times.
 
-![A visual representation of the 90:9:1 participation inequality model, showing ninety observers, nine occasional contributors and one consistent contributor highlighted in gold.](/images/open-table/cognitive-gold.svg)
+![A visual representation of the 90:9:1 participation inequality model, showing ninety observers, nine occasional contributors and one consistent contributor highlighted in gold.](/images/cognitive-gold.webp)
 
 *Figure 1 — Cognitive Gold. A conceptual representation of Nielsen's 90:9:1 participation inequality model (2006). The proportions illustrate a heuristic, not a universal empirical distribution.*
 
@@ -71,6 +71,11 @@ Not necessarily the same model, the same environment or the same tools. Everyone
 
 Now imagine these environments connected through protocols such as the [Model Context Protocol (MCP)](https://modelcontextprotocol.io/), with access to the community's memory, discussions, documents, hypotheses and research findings, governed by shared rules and permissions.
 
+<video controls preload="metadata" poster="/images/cognitive-gold.webp" style="width:100%;max-width:720px;border-radius:12px;margin:1.5rem auto;display:block;">
+  <source src="/video/orchestration.mp4" type="video/mp4" />
+  Your browser does not support the video element.
+</video>
+
 A researcher develops a hypothesis. Their agent helps them explore it. Another participant challenges it based on personal experience. A second agent spots a contradiction. Someone else brings in research conducted on the other side of the world.
 
 The original idea changes, grows, or perhaps gets abandoned altogether.
@@ -95,7 +100,7 @@ To describe this possible evolution of learning communities, I'd like to propose
 
 *Pyragogy — Proposed working definition, v0.1, November 2026.*
 
-![Conceptual architecture of Human–Agentic Orchestration, illustrating interconnected human participants and their AI agents, coordinated through shared knowledge resources, contextual memory, governed interfaces and feedback loops.](/images/open-table/hao-architecture.svg)
+
 
 *Figure 2 — Human–Agentic Orchestration. Proposed conceptual architecture for interconnected human–AI learning communities. Human participants retain agency and accountability. Pyragogy, 2026.*
 
@@ -121,7 +126,7 @@ At least initially, I envisage five dimensions around which we could build and o
 
 - **Emergent quality.** Evaluating what arises from these interactions without assuming that collective outcomes are necessarily better than individual ones.
 
-![Five interconnected dimensions of Human–Agentic Orchestration: distributed participation, shared memory, adaptive orchestration, reciprocal learning and emergent quality, supported by governance, provenance, accountability and human agency.](/images/open-table/hao-five-dimensions.svg)
+
 
 *Figure 3 — The five dimensions of Human–Agentic Orchestration. Preliminary conceptual framework, v0.1. Governance, provenance, accountability and human agency are cross-cutting conditions. Pyragogy, 2026.*
 
@@ -169,7 +174,7 @@ Perhaps we're still trying to apply categories inherited from a model of knowled
 
 **What if the new cognitive gold were no longer found exclusively in that one per cent of individuals, but in the quality of the relationships we manage to build between different forms of intelligence?**
 
-![Human and artificial contributions passing through cycles of dialogue, criticism, revision and synthesis, potentially generating collective knowledge that exceeds what individual participants could produce independently.](/images/open-table/emergent-cognitive-value.svg)
+
 
 *Figure 4 — Beyond Authorship. Emergent cognitive value as a possible outcome of interconnected human–AI contributions. The figure illustrates a research hypothesis, not a demonstrated effect. Pyragogy, 2026.*
 
