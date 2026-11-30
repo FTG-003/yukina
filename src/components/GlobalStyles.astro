@@ -20,9 +20,14 @@ import "overlayscrollbars/overlayscrollbars.css";
     --card-color-transparent: oklch(100% 0 0 / 85%);
     --background-color: oklch(97% 0.01 var(--hue));
 
-    --brand-font: "Raleway", "Noto Sans SC", sans-serif;
-    --primary-font: "Noto Sans SC", sans-serif;
+    --brand-font: "Raleway", "Noto Sans SC", system-ui, sans-serif;
+    --primary-font: system-ui, "Noto Sans SC", sans-serif;
     --code-font: "JetBrains Mono", "Fira Code", monospace;
+
+    /* Leggibilità testo */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
 
     --page-width-lg: 992px;
     --page-width-xl: 1264px;

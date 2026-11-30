@@ -21,6 +21,9 @@ import partytown from "@astrojs/partytown";
 // https://astro.build/config
 export default defineConfig({
   site: YukinaConfig.site,
+  server: {
+    allowedHosts: ["antigravity.pyragogy.org", ".pyragogy.org"],
+  },
   integrations: [
     tailwind(),
     svelte(),
@@ -30,7 +33,7 @@ export default defineConfig({
       containers: ["main", "footer", ".banner-inner"],
       smoothScrolling: true,
       progress: true,
-      cache: true,
+      cache: process.env.NODE_ENV === 'production',
       preload: true,
       updateHead: true,
       updateBodyClass: false,

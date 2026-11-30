@@ -102,7 +102,6 @@ To describe this possible evolution of learning communities, I'd like to propose
 
 
 
-*Figure 2 — Human–Agentic Orchestration. Proposed conceptual architecture for interconnected human–AI learning communities. Human participants retain agency and accountability. Pyragogy, 2026.*
 
 I'm not simply referring to the coordination of multiple artificial agents to achieve an operational objective.
 
@@ -126,9 +125,6 @@ At least initially, I envisage five dimensions around which we could build and o
 
 - **Emergent quality.** Evaluating what arises from these interactions without assuming that collective outcomes are necessarily better than individual ones.
 
-
-
-*Figure 3 — The five dimensions of Human–Agentic Orchestration. Preliminary conceptual framework, v0.1. Governance, provenance, accountability and human agency are cross-cutting conditions. Pyragogy, 2026.*
 
 These dimensions do not yet constitute a validated model. They're a first attempt to give shape to something I'd like to study.
 
@@ -174,9 +170,6 @@ Perhaps we're still trying to apply categories inherited from a model of knowled
 
 **What if the new cognitive gold were no longer found exclusively in that one per cent of individuals, but in the quality of the relationships we manage to build between different forms of intelligence?**
 
-
-
-*Figure 4 — Beyond Authorship. Emergent cognitive value as a possible outcome of interconnected human–AI contributions. The figure illustrates a research hypothesis, not a demonstrated effect. Pyragogy, 2026.*
 
 ## Three questions I'd like to put to the test
 
@@ -243,6 +236,10 @@ I've outlined seven possible areas of research:
 I'd like everyone to have the opportunity to explore whatever interests them most, contributing to a shared project and, hopefully, learning something along the way.
 
 Continuity of care is our shared problem.
+
+![A comparison of perspectives on what makes participation difficult in healthcare and learning communities — from access and time to confidence, trust, and complexity.](/images/confronto_viste.webp)
+
+*Figure — Participation barriers across contexts. A comparison of perspectives on what makes participation difficult, whether in healthcare or in learning communities.*
 
 Alongside that work, however, I'd like to observe how this community organises itself, learns and produces knowledge.
 
