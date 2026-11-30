@@ -2,13 +2,13 @@
 ---
 title: "The Open Table"
 published: 2026-12-05
-draft: true
+draft: false
 description: "What if cognitive gold were no longer exclusively human?"
 author: Fabrizio Terzi
 category: Laboratory
 tags: [Pyragogy, UnPeeragogy, Human-AI, HAO, Participation, Healthcare, CognitiveGold, AriannaLab, Research]
-bannerImage: "/banner/22.webp"
-cover: "/banner/22.webp"
+bannerImage: "/banner/open-table.webp"
+cover: "/banner/open-table.webp"
 ---
 
 # The Open Table
