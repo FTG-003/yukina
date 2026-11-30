@@ -7,8 +7,8 @@ description: "What if cognitive gold were no longer exclusively human?"
 author: Fabrizio Terzi
 category: Laboratory
 tags: [Pyragogy, UnPeeragogy, Human-AI, HAO, Participation, Healthcare, CognitiveGold, AriannaLab, Research]
-bannerImage: "/banner/open-table.webp"
-cover: "/banner/open-table.webp"
+bannerImage: "/banner/23.webp"
+cover: "/banner/23.webp"
 ---
 
 # The Open Table
@@ -72,7 +72,7 @@ Not necessarily the same model, the same environment or the same tools. Everyone
 Now imagine these environments connected through protocols such as the [Model Context Protocol (MCP)](https://modelcontextprotocol.io/), with access to the community's memory, discussions, documents, hypotheses and research findings, governed by shared rules and permissions.
 
 <video controls preload="metadata" poster="/images/orchestration-poster.webp" style="width:100%;max-width:720px;border-radius:12px;margin:1.5rem auto;display:block;">
-  <source src="/video/orchestration.mp4" type="video/mp4" />
+  <source src="/video/orchestration-silent.mp4" type="video/mp4" />
   Your browser does not support the video element.
 </video>
 
