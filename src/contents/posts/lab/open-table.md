@@ -1,7 +1,7 @@
 
 ---
 title: "The Open Table"
-published: 2026-12-05
+published: 2026-11-30
 draft: false
 description: "What if cognitive gold were no longer exclusively human?"
 author: Fabrizio Terzi
